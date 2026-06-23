@@ -1,4 +1,6 @@
 # Neural Search Engine for PDFs
+[screen-capture (8).webm](https://github.com/user-attachments/assets/f68a869f-0203-4b39-a36c-c221917d2f2d)
+
 
 A professional MS-level AI/ML portfolio project for semantic PDF search and document intelligence.
 
